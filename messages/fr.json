@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "states": "États",
+    "incentives": "Types d'Aides",
+    "calculator": "Calculateur",
+    "installers": "Installateurs",
+    "guide": "Guide Solaire"
+  },
+  "hero": {
+    "title": "Trouvez Toutes les Aides Solaires dans Votre État",
+    "subtitle": "Crédits d'impôt fédéraux, remises d'État et programmes des services publics — tout en un seul endroit.",
+    "cta": "Trouver Mon État",
+    "calc_cta": "Calculer les Économies"
+  },
+  "federal_itc": {
+    "title": "Crédit d'Impôt Fédéral d'Investissement de 30%",
+    "subtitle": "Disponible jusqu'en 2032 pour les propriétaires américains",
+    "description": "L'ITC vous permet de déduire 30% du coût d'installation solaire de vos impôts fédéraux — dollar pour dollar.",
+    "learn_more": "En Savoir Plus"
+  },
+  "stats": {
+    "states": "États Couverts",
+    "savings": "Économies Moyennes",
+    "federal": "Taux ITC Fédéral"
+  },
+  "states": {
+    "title": "Aides Solaires par État",
+    "subtitle": "Les 50 États classés par valeur totale des aides",
+    "search": "Rechercher un état...",
+    "rank": "Rang",
+    "state": "État",
+    "state_credit": "Crédit d'État",
+    "net_metering": "Comptage Net",
+    "sun_hours": "Heures de Soleil/Jour",
+    "payback": "Retour (ans)",
+    "score": "Score",
+    "view": "Voir",
+    "yes": "Oui",
+    "no": "Non"
+  },
+  "calc": {
+    "title": "Calculateur d'Économies Solaires",
+    "subtitle": "Estimez votre coût net après toutes les aides disponibles",
+    "system_cost": "Coût du Système ($)",
+    "monthly_bill": "Facture d'Électricité Mensuelle ($)",
+    "state": "Sélectionner un État",
+    "state_credit_pct": "Crédit Fiscal d'État (%)",
+    "calculate": "Calculer les Économies",
+    "federal_itc": "ITC Fédéral (30%)",
+    "state_credit": "Crédit d'État",
+    "net_cost": "Coût Net Après Aides",
+    "annual_savings": "Économies Annuelles Estimées",
+    "payback": "Période de Retour",
+    "years": "{n} ans",
+    "disclaimer": "Ce calculateur fournit des estimations. Consultez un installateur solaire et un conseiller fiscal pour des chiffres exacts."
+  },
+  "incentive": {
+    "deadline": "Date Limite",
+    "max": "Max",
+    "learn_more": "En Savoir Plus →",
+    "federal": "Fédéral",
+    "state": "État",
+    "utility": "Service Public"
+  },
+  "footer": {
+    "disclaimer": "Les données sur les aides peuvent changer. Vérifiez auprès des sources officielles avant l'installation.",
+    "visitors_today": "Aujourd'hui: {count}",
+    "visitors_total": "Total: {count}",
+    "rights": "Tous droits réservés.",
+    "data_source": "Données provenant de DSIRE, DOE et des offices d'énergie des États."
+  },
+  "guide": {
+    "title": "Comment Passer au Solaire",
+    "step1_title": "1. Trouvez les Aides de Votre État",
+    "step1_desc": "Parcourez les pages d'états pour voir toutes les aides fédérales, étatiques et des services publics dans votre région.",
+    "step2_title": "2. Calculez Vos Économies",
+    "step2_desc": "Utilisez notre calculateur pour estimer votre coût net après l'ITC fédéral de 30% plus les aides étatiques et des services publics.",
+    "step3_title": "3. Obtenez des Devis d'Installateurs",
+    "step3_desc": "Demandez des devis aux installateurs locaux les mieux notés et comparez les offres pour obtenir le meilleur deal."
+  },
+  "installers": {
+    "title": "Principaux Installateurs Solaires",
+    "subtitle": "Entreprises d'installation solaire reconnues nationalement",
+    "website": "Visiter le Site Web",
+    "states": "États Desservis",
+    "warranty": "Garantie",
+    "financing": "Financement"
+  }
+}

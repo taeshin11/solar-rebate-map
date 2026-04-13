@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Home",
+    "states": "States",
+    "incentives": "Incentive Types",
+    "calculator": "Calculator",
+    "installers": "Installers",
+    "guide": "Go Solar Guide"
+  },
+  "hero": {
+    "title": "Find Every Solar Incentive in Your State",
+    "subtitle": "Federal tax credits, state rebates, and utility programs — all in one place.",
+    "cta": "Find My State",
+    "calc_cta": "Calculate Savings"
+  },
+  "federal_itc": {
+    "title": "30% Federal Investment Tax Credit",
+    "subtitle": "Available through 2032 for US homeowners",
+    "description": "The ITC lets you deduct 30% of your solar installation cost from your federal taxes — dollar for dollar.",
+    "learn_more": "Learn More"
+  },
+  "stats": {
+    "states": "States Covered",
+    "savings": "Avg. Homeowner Savings",
+    "federal": "Federal ITC Rate"
+  },
+  "states": {
+    "title": "Solar Incentives by State",
+    "subtitle": "Browse all 50 states ranked by total incentive value",
+    "search": "Search states...",
+    "rank": "Rank",
+    "state": "State",
+    "state_credit": "State Credit",
+    "net_metering": "Net Metering",
+    "sun_hours": "Sun Hours/Day",
+    "payback": "Payback (yrs)",
+    "score": "Score",
+    "view": "View",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "calc": {
+    "title": "Solar Savings Calculator",
+    "subtitle": "Estimate your net cost after all available incentives",
+    "system_cost": "System Cost ($)",
+    "monthly_bill": "Monthly Electric Bill ($)",
+    "state": "Select State",
+    "state_credit_pct": "State Tax Credit (%)",
+    "calculate": "Calculate Savings",
+    "federal_itc": "Federal ITC (30%)",
+    "state_credit": "State Credit",
+    "net_cost": "Net Cost After Incentives",
+    "annual_savings": "Est. Annual Savings",
+    "payback": "Payback Period",
+    "years": "{n} years",
+    "disclaimer": "This calculator provides estimates only. Consult a solar installer and tax advisor for exact figures."
+  },
+  "incentive": {
+    "deadline": "Deadline",
+    "max": "Max",
+    "learn_more": "Learn More →",
+    "federal": "Federal",
+    "state": "State",
+    "utility": "Utility"
+  },
+  "footer": {
+    "disclaimer": "Incentive data may change. Verify with official sources before installation.",
+    "visitors_today": "Today: {count}",
+    "visitors_total": "Total: {count}",
+    "rights": "All rights reserved.",
+    "data_source": "Data sourced from DSIRE, DOE, and state energy offices."
+  },
+  "guide": {
+    "title": "How to Go Solar",
+    "step1_title": "1. Find Your State Incentives",
+    "step1_desc": "Browse our state pages to see all available federal, state, and utility incentives in your area.",
+    "step2_title": "2. Calculate Your Savings",
+    "step2_desc": "Use our calculator to estimate your net cost after the 30% federal ITC plus state and utility incentives.",
+    "step3_title": "3. Get Quotes from Installers",
+    "step3_desc": "Request quotes from top-rated local installers and compare offers to get the best deal."
+  },
+  "installers": {
+    "title": "Top Solar Installers",
+    "subtitle": "Nationally recognized solar installation companies",
+    "website": "Visit Website",
+    "states": "States Served",
+    "warranty": "Warranty",
+    "financing": "Financing"
+  }
+}

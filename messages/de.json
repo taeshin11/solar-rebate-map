@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "states": "Bundesstaaten",
+    "incentives": "Förderarten",
+    "calculator": "Rechner",
+    "installers": "Installateure",
+    "guide": "Solar-Leitfaden"
+  },
+  "hero": {
+    "title": "Finden Sie alle Solar-Förderungen in Ihrem Bundesstaat",
+    "subtitle": "Bundessteuergutschriften, staatliche Rückerstattungen und Versorgerprogramme — alles an einem Ort.",
+    "cta": "Meinen Staat finden",
+    "calc_cta": "Einsparungen berechnen"
+  },
+  "federal_itc": {
+    "title": "30% Bundes-Investitionssteuergutschrift",
+    "subtitle": "Bis 2032 für US-Hausbesitzer verfügbar",
+    "description": "Der ITC ermöglicht es Ihnen, 30% der Solarinstallationskosten von Ihren Bundessteuern abzuziehen — Dollar für Dollar.",
+    "learn_more": "Mehr erfahren"
+  },
+  "stats": {
+    "states": "Abgedeckte Staaten",
+    "savings": "Durchschnittliche Einsparungen",
+    "federal": "Bundes-ITC-Satz"
+  },
+  "states": {
+    "title": "Solar-Förderungen nach Bundesstaat",
+    "subtitle": "Alle 50 Bundesstaaten nach Gesamtförderwert gerankt",
+    "search": "Bundesstaaten suchen...",
+    "rank": "Rang",
+    "state": "Bundesstaat",
+    "state_credit": "Staatsgutschrift",
+    "net_metering": "Netto-Verbrauchsmessung",
+    "sun_hours": "Sonnenstunden/Tag",
+    "payback": "Amortisation (Jahre)",
+    "score": "Bewertung",
+    "view": "Ansehen",
+    "yes": "Ja",
+    "no": "Nein"
+  },
+  "calc": {
+    "title": "Solar-Einsparungsrechner",
+    "subtitle": "Schätzen Sie Ihre Nettokosten nach allen verfügbaren Förderungen",
+    "system_cost": "Systemkosten ($)",
+    "monthly_bill": "Monatliche Stromrechnung ($)",
+    "state": "Bundesstaat auswählen",
+    "state_credit_pct": "Staatliche Steuergutschrift (%)",
+    "calculate": "Einsparungen berechnen",
+    "federal_itc": "Bundes-ITC (30%)",
+    "state_credit": "Staatsgutschrift",
+    "net_cost": "Nettokosten nach Förderungen",
+    "annual_savings": "Geschätzte jährliche Einsparungen",
+    "payback": "Amortisationszeit",
+    "years": "{n} Jahre",
+    "disclaimer": "Dieser Rechner liefert Schätzungen. Wenden Sie sich für genaue Zahlen an einen Solarinstallateur und Steuerberater."
+  },
+  "incentive": {
+    "deadline": "Frist",
+    "max": "Max",
+    "learn_more": "Mehr erfahren →",
+    "federal": "Bundes",
+    "state": "Staat",
+    "utility": "Versorger"
+  },
+  "footer": {
+    "disclaimer": "Förderdaten können sich ändern. Überprüfen Sie vor der Installation die offiziellen Quellen.",
+    "visitors_today": "Heute: {count}",
+    "visitors_total": "Gesamt: {count}",
+    "rights": "Alle Rechte vorbehalten.",
+    "data_source": "Daten aus DSIRE, DOE und staatlichen Energiebehörden."
+  },
+  "guide": {
+    "title": "Wie man auf Solar umsteigt",
+    "step1_title": "1. Staatliche Förderungen finden",
+    "step1_desc": "Durchsuchen Sie unsere Staatsseiten, um alle verfügbaren Bundes-, Staats- und Versorgungsförderungen in Ihrer Region zu sehen.",
+    "step2_title": "2. Einsparungen berechnen",
+    "step2_desc": "Nutzen Sie unseren Rechner, um Ihre Nettokosten nach dem 30% Bundes-ITC sowie staatlichen und Versorgungsförderungen zu schätzen.",
+    "step3_title": "3. Angebote von Installateuren einholen",
+    "step3_desc": "Fordern Sie Angebote von topbewerteten lokalen Installateuren an und vergleichen Sie Angebote für das beste Geschäft."
+  },
+  "installers": {
+    "title": "Top Solar-Installateure",
+    "subtitle": "National anerkannte Solar-Installationsunternehmen",
+    "website": "Website besuchen",
+    "states": "Bediente Staaten",
+    "warranty": "Garantie",
+    "financing": "Finanzierung"
+  }
+}

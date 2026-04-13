@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "states": "Estados",
+    "incentives": "Tipos de Incentivos",
+    "calculator": "Calculadora",
+    "installers": "Instaladores",
+    "guide": "Guía Solar"
+  },
+  "hero": {
+    "title": "Encuentra Todos los Incentivos Solares en Tu Estado",
+    "subtitle": "Créditos fiscales federales, reembolsos estatales y programas de servicios públicos — todo en un solo lugar.",
+    "cta": "Encuentra Mi Estado",
+    "calc_cta": "Calcular Ahorros"
+  },
+  "federal_itc": {
+    "title": "30% Crédito Fiscal Federal de Inversión",
+    "subtitle": "Disponible hasta 2032 para propietarios en EE.UU.",
+    "description": "El ITC te permite deducir el 30% del costo de instalación solar de tus impuestos federales — dólar por dólar.",
+    "learn_more": "Más Información"
+  },
+  "stats": {
+    "states": "Estados Cubiertos",
+    "savings": "Ahorro Promedio",
+    "federal": "Tasa ITC Federal"
+  },
+  "states": {
+    "title": "Incentivos Solares por Estado",
+    "subtitle": "Los 50 estados clasificados por valor total de incentivos",
+    "search": "Buscar estados...",
+    "rank": "Rango",
+    "state": "Estado",
+    "state_credit": "Crédito Estatal",
+    "net_metering": "Medición Neta",
+    "sun_hours": "Horas de Sol/Día",
+    "payback": "Recuperación (años)",
+    "score": "Puntuación",
+    "view": "Ver",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "calc": {
+    "title": "Calculadora de Ahorros Solares",
+    "subtitle": "Estima tu costo neto después de todos los incentivos disponibles",
+    "system_cost": "Costo del Sistema ($)",
+    "monthly_bill": "Factura Eléctrica Mensual ($)",
+    "state": "Seleccionar Estado",
+    "state_credit_pct": "Crédito Fiscal Estatal (%)",
+    "calculate": "Calcular Ahorros",
+    "federal_itc": "ITC Federal (30%)",
+    "state_credit": "Crédito Estatal",
+    "net_cost": "Costo Neto Después de Incentivos",
+    "annual_savings": "Ahorros Anuales Estimados",
+    "payback": "Período de Recuperación",
+    "years": "{n} años",
+    "disclaimer": "Esta calculadora proporciona estimaciones. Consulte a un instalador solar y asesor fiscal para cifras exactas."
+  },
+  "incentive": {
+    "deadline": "Fecha Límite",
+    "max": "Máx.",
+    "learn_more": "Más Información →",
+    "federal": "Federal",
+    "state": "Estatal",
+    "utility": "Servicio Público"
+  },
+  "footer": {
+    "disclaimer": "Los datos de incentivos pueden cambiar. Verifica con fuentes oficiales antes de la instalación.",
+    "visitors_today": "Hoy: {count}",
+    "visitors_total": "Total: {count}",
+    "rights": "Todos los derechos reservados.",
+    "data_source": "Datos de DSIRE, DOE y oficinas de energía estatales."
+  },
+  "guide": {
+    "title": "Cómo Instalar Energía Solar",
+    "step1_title": "1. Encuentra Incentivos de Tu Estado",
+    "step1_desc": "Explora las páginas de estados para ver todos los incentivos federales, estatales y de servicios públicos en tu área.",
+    "step2_title": "2. Calcula Tus Ahorros",
+    "step2_desc": "Usa nuestra calculadora para estimar tu costo neto después del ITC federal del 30% más incentivos estatales y de servicios públicos.",
+    "step3_title": "3. Obtén Cotizaciones de Instaladores",
+    "step3_desc": "Solicita cotizaciones a instaladores locales mejor valorados y compara ofertas para obtener el mejor trato."
+  },
+  "installers": {
+    "title": "Principales Instaladores Solares",
+    "subtitle": "Empresas de instalación solar reconocidas a nivel nacional",
+    "website": "Visitar Sitio Web",
+    "states": "Estados Atendidos",
+    "warranty": "Garantía",
+    "financing": "Financiamiento"
+  }
+}

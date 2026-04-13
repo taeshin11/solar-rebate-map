@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "홈",
+    "states": "주별 현황",
+    "incentives": "인센티브 유형",
+    "calculator": "계산기",
+    "installers": "설치업체",
+    "guide": "태양광 가이드"
+  },
+  "hero": {
+    "title": "내 주의 모든 태양광 인센티브 찾기",
+    "subtitle": "연방 세액공제, 주 환급금, 공과금 프로그램 — 한 곳에서 모두 확인하세요.",
+    "cta": "내 주 찾기",
+    "calc_cta": "절약 계산"
+  },
+  "federal_itc": {
+    "title": "30% 연방 투자 세액공제",
+    "subtitle": "2032년까지 미국 주택 소유자에게 제공",
+    "description": "ITC를 통해 태양광 설치 비용의 30%를 연방 세금에서 직접 공제받을 수 있습니다.",
+    "learn_more": "더 알아보기"
+  },
+  "stats": {
+    "states": "적용 주",
+    "savings": "평균 절약액",
+    "federal": "연방 ITC 비율"
+  },
+  "states": {
+    "title": "주별 태양광 인센티브",
+    "subtitle": "인센티브 총액 기준 50개 주 순위",
+    "search": "주 검색...",
+    "rank": "순위",
+    "state": "주",
+    "state_credit": "주 세액공제",
+    "net_metering": "넷 미터링",
+    "sun_hours": "일조 시간/일",
+    "payback": "회수 기간(년)",
+    "score": "점수",
+    "view": "보기",
+    "yes": "예",
+    "no": "아니오"
+  },
+  "calc": {
+    "title": "태양광 절약 계산기",
+    "subtitle": "모든 인센티브 적용 후 순비용 추정",
+    "system_cost": "시스템 비용 ($)",
+    "monthly_bill": "월 전기 요금 ($)",
+    "state": "주 선택",
+    "state_credit_pct": "주 세액공제 (%)",
+    "calculate": "절약액 계산",
+    "federal_itc": "연방 ITC (30%)",
+    "state_credit": "주 세액공제",
+    "net_cost": "인센티브 후 순비용",
+    "annual_savings": "연간 예상 절약액",
+    "payback": "회수 기간",
+    "years": "{n}년",
+    "disclaimer": "이 계산기는 추정치를 제공합니다. 정확한 수치는 설치업체와 세무사에게 문의하세요."
+  },
+  "incentive": {
+    "deadline": "마감일",
+    "max": "최대",
+    "learn_more": "더 알아보기 →",
+    "federal": "연방",
+    "state": "주",
+    "utility": "공과금"
+  },
+  "footer": {
+    "disclaimer": "인센티브 데이터는 변경될 수 있습니다. 설치 전 공식 출처를 확인하세요.",
+    "visitors_today": "오늘: {count}",
+    "visitors_total": "전체: {count}",
+    "rights": "모든 권리 보유.",
+    "data_source": "DSIRE, DOE 및 주 에너지 부서 데이터 기반."
+  },
+  "guide": {
+    "title": "태양광 설치 방법",
+    "step1_title": "1. 주별 인센티브 찾기",
+    "step1_desc": "주별 페이지를 탐색하여 연방, 주, 공과금 인센티브를 확인하세요.",
+    "step2_title": "2. 절약액 계산",
+    "step2_desc": "계산기를 사용하여 30% 연방 ITC 및 주/공과금 인센티브 후 순비용을 추정하세요.",
+    "step3_title": "3. 설치업체 견적 받기",
+    "step3_desc": "상위 평가 설치업체에 견적을 요청하고 비교하여 최적의 거래를 하세요."
+  },
+  "installers": {
+    "title": "주요 태양광 설치업체",
+    "subtitle": "전국적으로 인정받는 태양광 설치 회사",
+    "website": "웹사이트 방문",
+    "states": "서비스 주",
+    "warranty": "보증",
+    "financing": "금융"
+  }
+}

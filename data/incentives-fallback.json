@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "federal-itc",
+    "name": "Federal Investment Tax Credit (ITC)",
+    "type": "tax-credit",
+    "description": "The federal solar Investment Tax Credit (ITC) lets you deduct 30% of the cost of installing a solar energy system from your federal taxes. The credit applies to both residential and commercial systems, and there is no cap on its value.",
+    "howItWorks": "When you install a solar panel system, you can claim 30% of the total installation cost as a credit on your federal income tax return. Unlike a deduction, a tax credit reduces what you owe dollar-for-dollar. If the credit exceeds your tax liability in year one, the remaining credit can roll over to subsequent tax years.",
+    "eligibility": "US homeowners who own (not lease) a solar system installed on their primary or secondary residence. Must have federal tax liability to use the credit.",
+    "rate": "30% of system cost",
+    "validThrough": "2032-12-31",
+    "sourceUrl": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+    "example": "A $20,000 solar system qualifies for a $6,000 federal tax credit, reducing your net cost to $14,000."
+  },
+  {
+    "slug": "srec",
+    "name": "Solar Renewable Energy Certificates (SRECs)",
+    "type": "srec",
+    "description": "SRECs are tradeable certificates that represent the environmental benefit of 1 megawatt-hour (MWh) of solar electricity generation. In SREC-eligible states, utilities must buy a portion of their electricity from renewable sources and purchase SRECs to prove compliance.",
+    "howItWorks": "For every 1,000 kWh (1 MWh) your solar system generates, you earn one SREC. You can sell these SRECs through brokers or markets to utilities that need them for compliance. SREC prices vary by state and market conditions — typically $10–$300 per SREC.",
+    "eligibility": "Available in states with Renewable Portfolio Standards that include SREC requirements: MA, NJ, MD, PA, OH, IL, DC, DE, NH.",
+    "rate": "Varies by state market ($10–$300/SREC)",
+    "validThrough": "Ongoing (while state programs exist)",
+    "sourceUrl": "https://www.srecaware.com/",
+    "example": "A 5 kW system in NJ generating ~6 MWh/year earns ~6 SRECs worth $60–$180 annually."
+  },
+  {
+    "slug": "net-metering",
+    "name": "Net Metering",
+    "type": "net-metering",
+    "description": "Net metering is a billing arrangement that allows solar homeowners to send excess electricity to the grid in exchange for credits on their utility bill. When your solar panels produce more electricity than you use, the surplus goes to the grid, and when you need more than you produce, you draw from the grid.",
+    "howItWorks": "Your utility meter tracks electricity flowing both ways. Surplus solar energy exported to the grid earns credits at the retail electricity rate (in most states). These credits offset future electricity bills. At year-end, some utilities compensate you for remaining credits at the wholesale rate.",
+    "eligibility": "Available in most US states for systems up to a specified capacity limit (typically 10–25 kW for residential). Policies vary significantly by state and utility.",
+    "rate": "Credits at retail electricity rate (varies: $0.08–$0.35/kWh)",
+    "validThrough": "Policy varies by state",
+    "sourceUrl": "https://www.dsireusa.org/",
+    "example": "A homeowner exporting 200 kWh/month at $0.15/kWh earns $30/month in credits — $360/year."
+  },
+  {
+    "slug": "utility-rebates",
+    "name": "Utility Rebates",
+    "type": "rebate",
+    "description": "Many electric utilities offer cash rebates to customers who install solar energy systems. These programs help utilities meet renewable energy goals and reduce peak demand. Rebates are typically offered per watt of installed capacity or as a flat dollar amount.",
+    "howItWorks": "After installing your solar system, you apply to your utility with proof of installation. The utility pays a rebate — either per-watt (e.g., $0.30/watt) or as a flat amount ($500–$3,000). Rebates reduce your upfront cost immediately and are often processed within 60–90 days.",
+    "eligibility": "Varies by utility. Usually requires hiring a licensed installer, using approved equipment, and applying within a specific enrollment window. Funding is often limited.",
+    "rate": "$0.10–$0.50/watt or $500–$3,000 flat",
+    "validThrough": "Varies by program (often annual budget caps)",
+    "sourceUrl": "https://www.dsireusa.org/",
+    "example": "Xcel Energy offers $0.30/watt for a 5 kW system = $1,500 rebate, reducing net cost before federal ITC."
+  },
+  {
+    "slug": "property-tax-exemption",
+    "name": "Property Tax Exemption",
+    "type": "property-tax",
+    "description": "Many states exempt the added value of a solar energy system from property tax assessments. Without this exemption, installing solar could increase your property taxes because it raises your home's assessed value.",
+    "howItWorks": "When you install solar, your property assessor is prohibited from including the solar system's value when calculating your property tax. This means your property taxes stay the same even though your home's market value has increased.",
+    "eligibility": "Homeowners in states with solar property tax exemption laws. Usually applies to residential systems and doesn't require a separate application — it's automatic based on state law.",
+    "rate": "Savings depend on local tax rate and system value",
+    "validThrough": "Permanent law in most states",
+    "sourceUrl": "https://www.dsireusa.org/",
+    "example": "A $20,000 solar system in a state with 1.2% property tax saves $240/year in property taxes."
+  },
+  {
+    "slug": "sales-tax-exemption",
+    "name": "Sales Tax Exemption",
+    "type": "sales-tax",
+    "description": "Some states exempt solar equipment from state sales tax. This provides an immediate upfront discount on the purchase price of solar panels, inverters, and related equipment.",
+    "howItWorks": "When purchasing solar equipment in states with this exemption, the solar components are exempt from state sales tax. This is applied at the point of purchase by your installer. You don't need to file separately — it's built into your installer's pricing.",
+    "eligibility": "Residents in states with solar sales tax exemptions: AZ, CO, CT, FL, MA, MD, MN, NJ, NY, OR, TX, WA, and others.",
+    "rate": "Varies by state sales tax rate (typically 4–8% of equipment cost)",
+    "validThrough": "Permanent law in most states",
+    "sourceUrl": "https://www.dsireusa.org/",
+    "example": "A $15,000 system in a state with 6% sales tax saves $900 with the sales tax exemption."
+  }
+]

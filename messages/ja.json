@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "states": "州別",
+    "incentives": "インセンティブ種類",
+    "calculator": "計算機",
+    "installers": "設置業者",
+    "guide": "太陽光ガイド"
+  },
+  "hero": {
+    "title": "あなたの州のすべての太陽光インセンティブを見つける",
+    "subtitle": "連邦税額控除、州のリベート、公共料金プログラム — すべて一か所で。",
+    "cta": "州を探す",
+    "calc_cta": "節約額を計算"
+  },
+  "federal_itc": {
+    "title": "30%連邦投資税額控除",
+    "subtitle": "2032年まで米国の住宅所有者に提供",
+    "description": "ITCにより、太陽光設置費用の30%を連邦税から直接控除できます。",
+    "learn_more": "詳細を見る"
+  },
+  "stats": {
+    "states": "対象州",
+    "savings": "平均節約額",
+    "federal": "連邦ITC率"
+  },
+  "states": {
+    "title": "州別太陽光インセンティブ",
+    "subtitle": "インセンティブ総額ランキング全50州",
+    "search": "州を検索...",
+    "rank": "ランク",
+    "state": "州",
+    "state_credit": "州税額控除",
+    "net_metering": "ネットメータリング",
+    "sun_hours": "日照時間/日",
+    "payback": "回収期間（年）",
+    "score": "スコア",
+    "view": "表示",
+    "yes": "はい",
+    "no": "いいえ"
+  },
+  "calc": {
+    "title": "太陽光節約計算機",
+    "subtitle": "すべてのインセンティブ適用後の実質費用を見積もる",
+    "system_cost": "システム費用 ($)",
+    "monthly_bill": "月々の電気代 ($)",
+    "state": "州を選択",
+    "state_credit_pct": "州税額控除 (%)",
+    "calculate": "節約額を計算",
+    "federal_itc": "連邦ITC (30%)",
+    "state_credit": "州税額控除",
+    "net_cost": "インセンティブ後の実質費用",
+    "annual_savings": "年間推定節約額",
+    "payback": "回収期間",
+    "years": "{n}年",
+    "disclaimer": "この計算機は見積もりを提供します。正確な数字については設置業者と税務士にご相談ください。"
+  },
+  "incentive": {
+    "deadline": "期限",
+    "max": "最大",
+    "learn_more": "詳細を見る →",
+    "federal": "連邦",
+    "state": "州",
+    "utility": "公共料金"
+  },
+  "footer": {
+    "disclaimer": "インセンティブデータは変更される場合があります。設置前に公式情報源をご確認ください。",
+    "visitors_today": "本日: {count}",
+    "visitors_total": "合計: {count}",
+    "rights": "全著作権所有。",
+    "data_source": "DSIRE、DOE、州エネルギー機関のデータに基づく。"
+  },
+  "guide": {
+    "title": "太陽光の導入方法",
+    "step1_title": "1. 州別インセンティブを探す",
+    "step1_desc": "州別ページを閲覧して、連邦、州、公共料金のインセンティブを確認してください。",
+    "step2_title": "2. 節約額を計算する",
+    "step2_desc": "計算機を使って30%連邦ITCと州・公共料金インセンティブ後の実質費用を見積もりましょう。",
+    "step3_title": "3. 設置業者から見積もりを取る",
+    "step3_desc": "高評価の地元設置業者に見積もりを依頼し、比較して最良の取引をしましょう。"
+  },
+  "installers": {
+    "title": "主要太陽光設置業者",
+    "subtitle": "全国的に認められた太陽光設置会社",
+    "website": "ウェブサイトへ",
+    "states": "対応州",
+    "warranty": "保証",
+    "financing": "融資"
+  }
+}

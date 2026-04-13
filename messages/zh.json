@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "主页",
+    "states": "各州",
+    "incentives": "激励类型",
+    "calculator": "计算器",
+    "installers": "安装商",
+    "guide": "太阳能指南"
+  },
+  "hero": {
+    "title": "查找您所在州的所有太阳能激励措施",
+    "subtitle": "联邦税收抵免、州补贴和公用事业计划 — 一站式查询。",
+    "cta": "查找我的州",
+    "calc_cta": "计算节省额"
+  },
+  "federal_itc": {
+    "title": "30%联邦投资税收抵免",
+    "subtitle": "2032年前向美国房主提供",
+    "description": "ITC允许您将太阳能安装成本的30%直接从联邦税中扣除。",
+    "learn_more": "了解更多"
+  },
+  "stats": {
+    "states": "覆盖州数",
+    "savings": "平均节省额",
+    "federal": "联邦ITC比率"
+  },
+  "states": {
+    "title": "各州太阳能激励措施",
+    "subtitle": "按激励总价值排名的全50个州",
+    "search": "搜索州...",
+    "rank": "排名",
+    "state": "州",
+    "state_credit": "州税收抵免",
+    "net_metering": "净计量",
+    "sun_hours": "日照时数/天",
+    "payback": "回收期（年）",
+    "score": "评分",
+    "view": "查看",
+    "yes": "是",
+    "no": "否"
+  },
+  "calc": {
+    "title": "太阳能节省计算器",
+    "subtitle": "估算所有激励措施后的净成本",
+    "system_cost": "系统成本 ($)",
+    "monthly_bill": "月电费 ($)",
+    "state": "选择州",
+    "state_credit_pct": "州税收抵免 (%)",
+    "calculate": "计算节省额",
+    "federal_itc": "联邦ITC (30%)",
+    "state_credit": "州税收抵免",
+    "net_cost": "激励后净成本",
+    "annual_savings": "预估年节省额",
+    "payback": "回收期",
+    "years": "{n}年",
+    "disclaimer": "此计算器仅提供估算。请咨询太阳能安装商和税务顾问以获取准确数据。"
+  },
+  "incentive": {
+    "deadline": "截止日期",
+    "max": "最高",
+    "learn_more": "了解更多 →",
+    "federal": "联邦",
+    "state": "州",
+    "utility": "公用事业"
+  },
+  "footer": {
+    "disclaimer": "激励数据可能会更改。安装前请核实官方来源。",
+    "visitors_today": "今日: {count}",
+    "visitors_total": "总计: {count}",
+    "rights": "版权所有。",
+    "data_source": "数据来源：DSIRE、DOE及各州能源机构。"
+  },
+  "guide": {
+    "title": "如何安装太阳能",
+    "step1_title": "1. 查找州级激励措施",
+    "step1_desc": "浏览各州页面，查看所在地区的联邦、州和公用事业激励措施。",
+    "step2_title": "2. 计算节省额",
+    "step2_desc": "使用计算器估算30%联邦ITC及州和公用事业激励后的净成本。",
+    "step3_title": "3. 获取安装商报价",
+    "step3_desc": "向高评级本地安装商申请报价并比较，以获得最佳交易。"
+  },
+  "installers": {
+    "title": "顶级太阳能安装商",
+    "subtitle": "全国知名太阳能安装公司",
+    "website": "访问网站",
+    "states": "服务州",
+    "warranty": "保修",
+    "financing": "融资"
+  }
+}
